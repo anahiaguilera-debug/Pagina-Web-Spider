@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - Spider Inclusión</title>
+  <!-- Enlace a Bootstrap (El mismo que usas en index.html) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tu archivo de estilos por si quieres agregar detalles extras -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Un pequeño ajuste para centrar el formulario perfectamente en la pantalla */
+    body {
+      background-color: #f8f9fa; /* Fondo gris claro como el header */
+    }
+    .login-container {
+      max-width: 400px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="d-flex align-items-center justify-content-center min-vh-100">
+
+  <div class="login-container p-4 bg-white rounded shadow-sm">
+    <!-- Encabezado del Formulario -->
+    <div class="text-center mb-4">
+      <h2 class="fw-bold m-0"><span class="text-primary">Spider</span>Inclusión</h2>
+      <p class="text-muted">Ingresa a tu cuenta docente</p>
+    </div>
+
+    <!-- Formulario -->
+    <form>
+      <!-- Campo Correo -->
+      <div class="mb-3">
+        <label for="email" class="form-label">Correo Electrónico</label>
+        <input type="email" class="form-control" id="email" placeholder="nombre@colegio.cl" required>
+      </div>
+
+      <!-- Campo Contraseña -->
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input type="password" class="form-control" id="password" placeholder="••••••••" required>
+      </div>
+
+      <!-- Recordarme / Checkbox -->
+      <div class="mb-3 form-check d-flex justify-content-between align-items-center">
+        <div>
+          <input type="checkbox" class="form-check-input" id="remember">
+          <label class="form-check-label text-muted" for="remember">Recordarme</label>
+        </div>
+      </div>
+
+      <!-- Botón de Ingreso (Azul de Bootstrap) -->
+      <button type="submit" class="btn btn-primary w-100 py-2 mb-3">Iniciar Sesión</button>
+
+      <!-- Botón para Volver al Inicio -->
+      <div class="text-center">
+        <a href="index.html" class="text-decoration-none small text-secondary">← Volver al inicio</a>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

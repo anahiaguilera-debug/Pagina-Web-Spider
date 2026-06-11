@@ -1,0 +1,35 @@
+body {
+    background: linear-gradient(135deg, #4a266a, #6b3fa0, #8b5fbf);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+h1, h2 {
+    color: white;
+}
+
+p, li {
+    color: white;
+    font-size: 18px;
+}
+
+img {
+    width: 250px;
+    display: block;
+    margin: auto;
+}
+
+a {
+    color: white;
+    font-weight: bold;
+}

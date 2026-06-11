@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider Inclusión</title>
+    <!-- Asegúrate de mantener tu etiqueta de enlace a Bootstrap aquí arriba si la tenías -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="d-flex flex-column min-vh-100">
+   
+    <!-- LOGIN -->
+<div id="login">
+    <div class="login-box">
+        <h2>🔐 Iniciar Sesión</h2>
+
+        <input type="email" id="correo" placeholder="Correo">
+        <input type="password" id="clave" placeholder="Contraseña">
+
+        <button onclick="iniciarSesion()">Ingresar</button>
+
+        <p id="mensaje"></p>
+    </div>
+</div>
+
+<!-- CONTENIDO OCULTO -->
+<div id="contenido" style="display:none;">
+</div>
+
+    <!-- HEADER: Encabezado de la página -->
+    <header class="bg-light py-3 border-bottom">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <h1 class="m-0"><span>Spider</span>Inclusión</h1>
+                <p class="text-muted m-0">Un mundo más inclusivo a través de la programación</p>
+            </div>
+            <div>
+                <!-- Cambiamos los botones de tienda por accesos útiles para las profes -->
+                <form action="inicio.html"></form>
+               <a href="seccion.html" class="btn btn-outline-dark me-2">inicia secion</a>
+                <a href="#contacto" class="btn btn-success">Soporte PIE</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN: Contenido principal -->
+   <main class="container my-5 flex-grow-1">
+        
+        <section class="mb-5">
+            <div class="card p-4 shadow-sm" style="border-left: 5px solid #9d4edd !important;">
+                <div class="row align-items-center">
+                    <div class="col-md-12">
+                        <h2 class="fw-bold mb-3" style="color: #e0aaff !important;">¿Quiénes Somos?</h2>
+                        <p class="text-muted" style="line-height: 1.7; font-size: 1.05rem;">
+                            El Trastorno del Espectro Autista (TEA) afecta principalmente la interacción social, la comunicación y el procesamiento sensorial. Muchos niños con TEA presentan dificultades para expresar emociones, adaptarse a cambios de rutina o desenvolverse en ambientes con exceso de estímulos, lo que puede generar ansiedad y estrés.
+                        </p>
+                        <p class="text-muted" style="line-height: 1.7; font-size: 1.05rem;">
+                            Frente a esta realidad surge <strong style="color: #9d4edd;">"Spider Inclusión"</strong>, un proyecto basado en robótica y programación que busca entregar apoyo emocional e interacción visual mediante un robot programable con movimiento, luces y reproducción de voz. Nuestro propósito principal es crear una herramienta didáctica e inclusiva que permita facilitar ciertas actividades y generar una experiencia interactiva más cercana y entretenida para niños con TEA.
+                        </p>
+                        <p class="text-muted mb-0" style="line-height: 1.7; font-size: 1.05rem;">
+                            Además de representar una solución tecnológica, este proyecto busca demostrar cómo la programación y la robótica pueden utilizarse con fines sociales y educativos, contribuyendo a una sociedad más inclusiva y consciente de las necesidades de las personas neurodivergentes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="card">
+    <h3>🤖 Conoce a Spider</h3>
+    <p>
+        Descubre quién es Spider, sus funciones y cómo ayuda a niños y niñas con TEA y otras necesidades educativas.
+    </p>
+
+    <a href="spider.html" class="btn-card">
+        Conocer a Spider
+    </a>
+
+   <h2 id="emocionSpider">😊 Estoy feliz de ayudarte</h2>
+   
+
+<button onclick="cambiarEmocion()">
+    Cambiar emoción de Spider
+</button>
+
+</div>
+
+        <hr style="border-color: #32264d !important;" class="my-5">
+          <!-- SECCIÓN: TABLERO DE LOGROS Y MEDALLAS DIGITALES -->
+<section class="container my-5">
+  <div class="text-center mb-4">
+    <h2 class="fw-bold text-dark">🏆 Tablero de Logros Inclusivos</h2>
+    <p class="text-muted">¡Reconoce y premia las grandes acciones de tus estudiantes acompañados de Spider!</p>
+  </div>
+
+  <!-- Fila de Tarjetas (Medallas) -->
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    
+    <!-- Medalla 1: Empatía -->
+    <div class="col">
+      <div class="card h-100 border-success shadow-sm text-center p-3">
+        <div class="card-body">
+          <div class="display-3 mb-2">🤝</div>
+          <h5 class="card-title fw-bold text-success">Líder de la Empatía</h5>
+          <p class="card-text text-muted">Para el estudiante que apoya activamente a sus compañeros y fomenta un ambiente de respeto.</p>
+        </div>
+        <div class="card-footer bg-transparent border-0">
+          <span class="badge bg-success px-3 py-2">¡Asignar Medalla!</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Medalla 2: Trabajo en Equipo -->
+    <div class="col">
+      <div class="card h-100 border-primary shadow-sm text-center p-3">
+        <div class="card-body">
+          <div class="display-3 mb-2">🧩</div>
+          <h5 class="card-title fw-bold text-primary">Súper Conector</h5>
+          <p class="card-text text-muted">Para quien logra integrar a todos en los trabajos en grupo, asegurando que nadie se quede atrás.</p>
+        </div>
+        <div class="card-footer bg-transparent border-0">
+          <span class="badge bg-primary px-3 py-2">¡Asignar Medalla!</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Medalla 3: Superación -->
+    <div class="col">
+      <div class="card h-100 border-warning shadow-sm text-center p-3">
+        <div class="card-body">
+          <div class="display-3 mb-2">🚀</div>
+          <h5 class="card-title fw-bold text-warning text-dark">Espíritu de Superación</h5>
+          <p class="card-text text-muted">Para destacar el esfuerzo, la perseverancia y las ganas de aprender ante cualquier desafío.</p>
+        </div>
+        <div class="card-footer bg-transparent border-0">
+          <span class="badge bg-warning text-dark px-3 py-2">¡Asignar Medalla!</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+        <section>
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold m-0" style="color: #e0aaff !important;">Modulos de Aprendizaje</h2>
+                
+                <select id="categoria" class="form-select w-auto">
+                    <option value="todos">Ver todas las funciones</option>
+                    <option value="motricidad">Motricidad (Torres)</option> 
+                    <option value="cognitivo">Cognitivo (Colores y Letras)</option>
+                    <option value="emociones">Socioemocional (Emociones)</option>
+                </select>
+            </div>
+
+            <div class="row g-4" id="productosContainer">
+                
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Módulo Torres</h5>
+                            <p class="card-text text-muted">Ayuda al desarrollo de la motricidad fina y la paciencia, guiando al estudiante paso a paso en la construcción de estructuras.</p>
+                            <!-- EL BOTÓN TIENE QUE ESTAR AQUÍ ADENTRO -->
+            <a href="simacion.html" class="btn btn-dark mt-auto">Ver Simulación</a>
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Colores y Letras</h5>
+                            <p class="card-text text-muted">Estímulos visuales y reconocimiento a través de sensores. El robot reacciona de forma interactiva al identificar el elemento correcto.</p>
+                            <a href="configuracion.html" class="btn btn-dark mt-auto">Ver Configuración</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Reconocimiento Emocional</h5>
+                            <p class="card-text text-muted">Asistente terapéutico que utiliza luces tenues y sonidos suaves para ayudar a los niños con TEA a identificar y regular emociones.</p>
+                            <a href="dinamica.html" class="btn btn-dark mt-auto">Ver Dinámica</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER: Pie de página adaptado a tu liceo/colegio -->
+    <footer class="mt-auto bg-light py-4 border-top" id="contacto">
+        <div class="container">
+            <div class="row"> 
+                <!-- Columna 1: Contacto -->
+                <div class="col-md-4 mb-3">
+                    <h6 class="fw-bold">Proyecto Feria TP</h6>
+                    <p class="text-muted small mb-1">Contacto: spiderinclusion@gmail.com</p>
+                    <p class="text-muted small">Colegio Padre Damian / La Union - 2026</p>
+                </div>
+                <!-- Columna 2: Enlaces -->
+                <div class="col-md-4 mb-3">
+                    <h6 class="fw-bold">Enlaces</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-decoration-none text-muted">Inicio</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted"></a></li><li><a href="documentopie.html" class="text-decoration-none text-muted">Documentación PIE</a></li>
+
+                        <li><a href="#" class="text-decoration-none text-muted">Manual del Robot</a></li>
+                    </ul>
+                </div>
+                <!-- Columna 3: Suscribirse / Feedback -->
+                <div class="col-md-4 mb-3">
+                    <h6 class="fw-bold">Retroalimentación Docente</h6>
+                    <div class="input-group input-group-sm">
+                        <input type="email" class="form-control" placeholder="correo@colegio.cl">
+                        <button class="btn btn-success" type="button">Enviar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
