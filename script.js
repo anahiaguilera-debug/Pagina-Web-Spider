@@ -19,7 +19,7 @@ function iniciarSesion() {
     let correo = document.getElementById("correo").value;
     let clave = document.getElementById("clave").value;
 
-    if (correo.trim() !== "" && clave.trim() !== "") {
+    if (correo.trim() !== "" && clave.trim() ) {
 
         localStorage.setItem("sesionSpider", "activa");
 

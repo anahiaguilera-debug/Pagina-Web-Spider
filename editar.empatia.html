@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Medalla - Spider Inclusión</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Estilo oscuro para combinar con tu hermoso diseño */
+    body {
+      background: radial-gradient(circle, #2d124d 0%, #120524 100%);
+      color: #ffffff;
+    }
+    .edit-container {
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid #198754; /* Borde verde neón como tu medalla */
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body class="d-flex align-items-center justify-content-center min-vh-100">
+
+  <div class="container edit-container p-5 shadow-lg">
+    <div class="text-center mb-4">
+      <div class="display-2 mb-2">🤝</div>
+      <h2 class="fw-bold text-success">Modificar Medalla: Líder de la Empatía</h2>
+      <p class="text-muted">Personaliza los datos de la insignia antes de asignarla</p>
+    </div>
+
+    <form action="index.html">
+      
+      <div class="mb-3">
+        <label class="form-label fw-bold">Nombre del Estudiante:</label>
+        <input type="text" class="form-control" placeholder="Ej: Juanito Pérez" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label fw-bold">Título de la Medalla:</label>
+        <input type="text" class="form-control" value="Líder de la Empatía">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label fw-bold">Descripción o Mensaje de Felicitación:</label>
+        <textarea class="form-control" rows="3">Para el estudiante que apoya activamente a sus compañeros y fomenta un ambiente de respeto.</textarea>
+      </div>
+
+      <div class="d-flex gap-3 mt-4">
+        <button type="submit" class="btn btn-success w-100 py-2 fw-bold">Guardar y Asignar</button>
+        <a href="index.html" class="btn btn-outline-light w-100 py-2">Cancelar</a>
+      </div>
+
+    </form>
+  </div>
+
+</body>
+</html>

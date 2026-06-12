@@ -1,137 +1,102 @@
-/* FONDO */
+/* --- CONFIGURACIÓN GENERAL Y FONDO CLARITO ESCOLAR --- */
 body {
-    background: linear-gradient(
-        135deg,
-        #1a001f,
-        #4c0066,
-        #8b0033,
-        #cc0033
-    );
-    color: white;
-    font-family: 'Segoe UI', sans-serif;
+  /* Fondo clarito, limpio y descansado para la vista */
+  background-color: #fcfafc !important;
+  
+  /* Un patrón ultra sutil de líneas escolares para que no se vea plano ni aburrido */
+  background-image: linear-gradient(rgba(141, 21, 59, 0.03) 1px, transparent 1px);
+  background-size: 100% 40px;
+  
+  /* Letras oscuras en tono burdeo profundo para un contraste excelente */
+  color: #4a071a !important; 
+  font-family: 'Poppins', 'Ubuntu', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
 }
 
-/* TÍTULOS */
-h1, h2, h3, h4 {
-    color: #ffffff;
-    text-shadow: 0 0 12px #ff66cc;
+/* --- TEXTO DE LOS PÁRRAFOS Y TARJETAS (MÁXIMO CONTRASTE) --- */
+p, .card-text {
+  color: #5c1626 !important; /* Burdeo suave pero oscuro, súper cómodo para leer */
+  font-weight: 500 !important;
 }
 
-/* TEXTO */
-p, li, span {
-    color: #ffffff;
+/* --- BOTONES SUPERIORES (MENÚ DE ARRIBA) --- */
+/* Tus botones ahora combinan con el delantal del PIE */
+.btn-danger, [style*="background-color: #b53c7a"] {
+  background: #8d153b !important; /* ¡Burdeo institucional del delantal! */
+  border: none !important;
+  border-radius: 12px !important;
+  color: white !important;
+  font-weight: bold !important;
+  box-shadow: 0 4px 10px rgba(141, 21, 59, 0.2);
+  transition: all 0.3s ease;
 }
 
-/* TARJETAS */
+.btn-danger:hover, [style*="background-color: #b53c7a"]:hover {
+  background: #6b0d2b !important; /* Se oscurece un poquito al pasar el mouse */
+  transform: translateY(-2px);
+}
+
+/* --- SECCIÓN ¿QUIÉNES SOMOS? (CONTENEDOR PRINCIPAL) --- */
+.contenedor-quienes-somos, [class*="border-secondary"] {
+  background: #ffffff !important; /* Fondo blanco impecable para la lectura */
+  border: 3px solid #8d153b !important; /* Borde burdeo grueso y elegante */
+  border-radius: 25px !important; /* Esquinas redondeadas bonitas */
+  box-shadow: 0 8px 24px rgba(141, 21, 59, 0.1) !important;
+  padding: 40px !important;
+}
+
+/* Títulos principales en Burdeo Fuerte */
+h1, h2, .titulo-animado {
+  color: #8d153b !important; 
+  font-weight: 800 !important;
+}
+
+/* Palabras destacadas en el texto */
+.resaltado-celeste, strong {
+  color: #d4af37 !important; /* Un tono oro/mostaza que combina precioso con el burdeo */
+  font-weight: bold !important;
+}
+
+/* --- TABLERO DE MEDALLAS Y TARJETAS --- */
+/* Tarjetas con fondo blanco para que resalten las descripciones limpiamente */
 .card {
-    background: rgba(255, 255, 255, 0.08);
-    border: 2px solid rgba(255, 102, 204, 0.4);
-    border-radius: 25px;
-    padding: 25px;
-    box-shadow: 0 0 20px rgba(255, 0, 102, 0.3);
-    transition: all 0.3s ease;
+  background: #ffffff !important;
+  border-radius: 20px !important;
+  box-shadow: 0 6px 18px rgba(141, 21, 59, 0.05) !important;
+  transition: transform 0.3s ease;
 }
 
 .card:hover {
-    transform: scale(1.03);
-    box-shadow: 0 0 35px rgba(255, 102, 204, 0.7);
+  transform: translateY(-5px);
 }
 
-/* BOTONES */
-button,
-.btn,
-a.btn {
-    background: linear-gradient(45deg, #ff0066, #9900ff);
-    color: white;
-    border: none;
-    border-radius: 15px;
-    padding: 12px 24px;
-    font-weight: bold;
-    transition: 0.3s;
+/* Bordes de las tarjetas del tablero ajustados a la nueva identidad */
+.card:nth-child(1), .border-success {
+  border: 3px solid #8d153b !important; /* Medalla de Empatía en Burdeo */
+}
+.btn-success {
+  background-color: #8d153b !important;
+  border-radius: 10px !important;
+  color: white !important;
 }
 
-button:hover,
-.btn:hover,
-a.btn:hover {
-    box-shadow: 0 0 20px #ff66cc;
-} 
-
-/* FORZAR TEXTO BLANCO */
-p,
-span,
-li,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    color: #ffffff !important;
-    opacity: 1 !important;
+.card:nth-child(2), .border-info {
+  border: 3px solid #d4af37 !important; /* Medalla de Conector en Oro */
+}
+.btn-info {
+  background-color: #d4af37 !important;
+  border-radius: 10px !important;
+  color: #4a071a !important;
+  font-weight: bold !important;
 }
 
-/* Texto dentro de tarjetas */
-.card p,
-.card span,
-.card li,
-.card h1,
-.card h2,
-.card h3,
-.card h4 {
-    color: #ffffff !important;
+.card:nth-child(3), .border-warning {
+  border: 3px solid #a36f16 !important; /* Medalla de Superación en un mostaza tierra */
 }
-
-/* Enlaces */
-a {
-    color: #ffffff !important;
-} 
-
-/* LOGIN */
-#login{
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg,#3d1f5e,#5b2a86,#6f42c1);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 99999;
-}
-
-.login-box{
-    background: rgba(0,0,0,0.4);
-    padding: 40px;
-    border-radius: 20px;
-    width: 400px;
-    text-align: center;
-}
-
-.login-box h2{
-    color: white;
-    margin-bottom: 20px;
-}
-
-.login-box input{
-    width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    border-radius: 10px;
-    border: none;
-}
-
-.login-box button{
-    width: 100%;
-    padding: 12px;
-    background: #8e44ad;
-    color: white;
-    border: none;
-    border-radius: 10px;
-    font-weight: bold;
-}
-
-#mensaje{
-    color: #ffb3b3;
-    margin-top: 10px;
+.btn-warning {
+  background-color: #a36f16 !important;
+  border-radius: 10px !important;
+  color: white !important;
 }
